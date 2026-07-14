@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/abhin/Desktop/Mlops/Experiments_MLflow/mlruns/2/models/m-168e3a9704324afe8a7c14d05b3a9cfe/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-168e3a9704324afe8a7c14d05b3a9cfe
+model_size_bytes: 1993545
+model_uuid: m-168e3a9704324afe8a7c14d05b3a9cfe
+prompts: null
+run_id: ec7ab16f39304e81868c39a66568f060
+utc_time_created: '2026-07-14 22:54:04.095009'
